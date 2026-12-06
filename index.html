@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Malditos Goblins RPG — Criador de Fichas (3ª Ed.)</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('malditos_goblins_theme');
+          if (saved !== 'light') {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-stone-100 text-stone-900 dark:bg-stone-950 dark:text-stone-100 antialiased selection:bg-lime-500 selection:text-stone-950 transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
